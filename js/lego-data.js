@@ -38,7 +38,8 @@ const legoSets = [
         ],
         premium: false,
         price: 300000,
-        mayarUrl: "https://gigital.myr.id/checkout/dental-chair-lego-modern"
+        //mayarUrl: "https://gigital.myr.id/checkout/dental-chair-lego-modern"
+          mayarUrl: "https://ideascdn.lego.com/media/generate/lego_ci/fae84bc6-d70c-4f6d-a23c-a0eeb344328a/original:0:0/webp"
     },
       {
         id: "Lego-003",
