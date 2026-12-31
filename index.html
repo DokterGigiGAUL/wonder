@@ -7,8 +7,39 @@
   <title>Wonder App Kedokteran Gigi</title>
   <link rel="canonical" href="https://doktergigigaul.github.io/wonder/" />
   <link rel="icon" type="image/png" href="assets/images/favicon.ico" sizes="any" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 	<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+	<!-- Tailwind CSS CDN-->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nothing+You+Could+Do&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/index.css" />
+	<style type="text/tailwindcss">
+    @import "tailwindcss";
+  
+    @font-face {
+    font-family: 'SFPro';
+    src: url('./assets/fonts/SF-Pro.ttf') format('ttf');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+    }
+
+		    @theme {
+ /* Fonts */
+      --font-sans: "Inter", "SFPro", "Inter Tight", ui-sans-serif, system-ui, sans-serif;
+      --font-display: "SFPro", "Inter", "Inter Tight", sans-serif;
+      --font-hand: "Nothing You Could Do", cursive;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+  
+      /* Line heights */
+      --leading-115: 1.15;
+      --leading-125: 1.25;
+      --leading-15: 1.5;
+		}
+	</style>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
