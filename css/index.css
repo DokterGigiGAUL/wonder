@@ -50,6 +50,7 @@ Rapihkan kode CSS berikut:
        -moz-osx-font-smoothing: grayscale;
       background: var(--bg);
       color: var(--text);
+      margin:0;
    }
    
    /* Base Layout Containers */
@@ -226,7 +227,7 @@ Rapihkan kode CSS berikut:
 .header {
     background: var(--primary); 
     color: var(--card);
-    padding: 16px 24px;
+    padding: 12px 24px;
     gap: var(--home-card-gap);
     display: flex;
     justify-content: space-between;
@@ -239,6 +240,7 @@ Rapihkan kode CSS berikut:
     margin-bottom: 0;
     flex: 1;
     text-align: left;
+   padding-bottom:6px;
 }
 
 .app-brand {
@@ -248,8 +250,8 @@ Rapihkan kode CSS berikut:
 }
 
 .app-brand img {
-    width: 28px;
-    height: 28px;
+    width: 24px;
+    height: 24px;
     object-fit: contain;
 }
 
@@ -257,8 +259,7 @@ Rapihkan kode CSS berikut:
    2b. SEARCH BAR (GLOBAL — index & explore)
    ========================================== */
 .search-bar-wrap {
-    padding: 24px;
-       margin-bottom: 16px;
+    margin-bottom: 24px;
 }
 
 .search-bar {
@@ -449,7 +450,7 @@ Rapihkan kode CSS berikut:
    .featured-hero {
        position: relative;
        width: auto;
-       aspect-ratio:3 / 2;
+       aspect-ratio: 6 / 5;
        margin: 0px;
        border-radius: 0;
        display: block;
@@ -475,9 +476,9 @@ Rapihkan kode CSS berikut:
 
    .featured-overlay {
        position: absolute;
-       /*inset: 72px 0 auto 0;*/
+       inset: 72px 0 auto 0;
        z-index: 2;
-       padding: 0 24px 36px;
+       padding: 24px;
        display: flex;
        flex-direction: column;
        gap: 12px;
@@ -558,7 +559,7 @@ Rapihkan kode CSS berikut:
    ========================================== */
    
    .category-section {
-       margin: 0px 16px 16px;
+       margin-bottom: 16px;
    }
    
    .category-grid {
@@ -1192,7 +1193,7 @@ Rapihkan kode CSS berikut:
 /* Pembungkus hero + kategori */
 .top-layout {
   display: grid;
-  gap: 16px;
+  gap: 0px;
   padding: 0px;
 }
 
@@ -1200,6 +1201,7 @@ Rapihkan kode CSS berikut:
 .top-layout .featured-hero,
 .top-layout .category-section {
   margin: 0;
+   padding: 24px;
 }
 
 @media (min-width: 1024px) {
