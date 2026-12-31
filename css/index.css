@@ -73,7 +73,7 @@ body {
 .header h1 {
     flex: 1;
     margin-bottom: 0;
-    font-size: var(--font-header);
+    font-size: var(--font-title);
     text-align: left;
 }
 
