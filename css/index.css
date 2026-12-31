@@ -290,7 +290,7 @@ body {
     position: relative;
     display: block;
     width: auto;
-    aspect-ratio: 3 / 2;
+    /*aspect-ratio: 3 / 2;*/
     margin: 0;
     border-radius: 0;
     background: #111111 center / cover no-repeat;
