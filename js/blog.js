@@ -1,5 +1,4 @@
     <!-- Scripts -->
-    <script>
       const BLOG_SITE = "doktergigigaul.wordpress.com";
       const BLOG_API =
         "https://public-api.wordpress.com/rest/v1.1/sites/" +
@@ -82,4 +81,3 @@
           });
         })
         .catch(() => pesan("Artikel belum dapat dimuat. Silakan coba lagi nanti."));
-    </script>
