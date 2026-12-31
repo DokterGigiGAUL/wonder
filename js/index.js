@@ -500,7 +500,9 @@ function renderFeaturedHero() {
     const heroItem = latestItems[0];
     if (!heroItem) return;
 
-    const urlBg = "https://doktergigigaul.wordpress.com/wp-content/uploads/2026/09/oral-cancer.webp";
+//    const urlBg = "https://doktergigigaul.wordpress.com/wp-content/uploads/2026/09/oral-cancer.webp";
+    const urlBg = "";
+
 //    featuredHero.style.backgroundImage = `url(${urlBg})`;
     
 // Menggunakan thumbnail dari konten terbaru yang ditemukan
