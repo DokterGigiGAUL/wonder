@@ -44,7 +44,7 @@
 }
 
 body {
-    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     background: var(--bg);
@@ -76,7 +76,6 @@ body {
     font-size: var(--font-title);
     text-align: left;
    font-weight: 800;
-   font-family: "SFPro", sans-serif;
 }
 
 .app-brand {
@@ -103,8 +102,8 @@ body {
    2b. SEARCH BAR (GLOBAL — index & explore)
    ========================================== */
 .search-bar-wrap {
-    padding: 24px;
-    margin-bottom: 16px;
+    padding-bottom: 24px;
+    margin-bottom: 24px;
 }
 
 .search-bar {
@@ -307,12 +306,12 @@ body {
 }
 
 .featured-overlay {
-    position: absolute;
+    /*position: absolute;*/
     z-index: 2;
     display: flex;
     flex-direction: column;
     gap: 12px;
-    padding: 0 24px 36px;
+    padding: 0;
     color: #fff;
 }
 
@@ -386,7 +385,7 @@ body {
    6. CATEGORIES & OTHER COMPONENTS
    ========================================== */
 .category-section {
-    margin: 0 16px 16px;
+    margin: 12px 24px!important;
 }
 
 .category-grid {
@@ -519,7 +518,7 @@ body {
     margin-top: 6px;
     border: 1.5px solid #f0f0f0;
     border-radius: 12px;
-    background: transparent;
+    background: var(--primary);
     color: #f0f0f0;
     font-size: var(--font-size);
 }
@@ -873,13 +872,14 @@ body {
 
 .top-layout {
     display: grid;
-    gap: 16px;
+    gap: 0px;
     padding: 0;
 }
 
 .top-layout .featured-hero,
 .top-layout .category-section {
     margin: 0;
+   padding:16px;
 }
 
 /* ==========================================
@@ -911,7 +911,6 @@ body {
     .featured-overlay {
         bottom: 0;
         gap: 18px;
-        padding: 24px;
     }
 
     .featured-item {
