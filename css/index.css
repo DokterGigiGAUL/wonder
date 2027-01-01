@@ -193,7 +193,7 @@
 }
 
 #ebook-container.horizontal-scroll {
-   padding-bottom:6px;
+   padding-bottom:24px;
 }
 
 #ebook-container.horizontal-scroll::-webkit-scrollbar,
@@ -225,7 +225,7 @@
        width: 100%;
        object-fit: cover;
        display: block;
-          border-radius: 0 0 var(--border-radius) var(--border-radius);
+          border-radius: var(--border-radius) var(--border-radius) 0 0;
           aspect-ratio: 10 / 9;
    }
 
@@ -359,6 +359,21 @@
        color: #fff;
        /*background: rgba(0, 0, 0, .25);
        backdrop-filter: blur(6px);*/
+       width: max-content;
+      margin-bottom: 6px;
+   }
+
+.featured-badgez {
+       display: inline-flex;
+       align-items: center;
+       gap: 6px;
+       padding: 0px;
+       border-radius: 999px;
+       font-size: var(--font-small);
+       font-weight: 400;
+       color: #fff;
+       background: rgba(0, 0, 0, .25);
+       backdrop-filter: blur(6px);
        width: max-content;
       margin-bottom: 6px;
    }
@@ -763,6 +778,10 @@
        
        font-size: var(--font-small);}
 
+   .featured-badgez {
+       
+       font-size: var(--font-small);}
+   
    .hero-featured-title {
        margin: 0;
        font-size: 48px;
