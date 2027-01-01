@@ -196,11 +196,11 @@ Rapihkan kode CSS berikut:
          margin: 0 auto;
       }
       .latest-info {
-   padding: 24px 16px;
+   padding: 24px 18px;
    }
 
    .section-header h2 {
-    margin: 24px 0;
+    margin: 24px 0 18px;
     font-size: var(--font-header);
 }
    .latest-title {
