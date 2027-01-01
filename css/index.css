@@ -163,6 +163,13 @@ Rapihkan kode CSS berikut:
    font-weight:800;
 }
 
+   .section-headerz h2 {
+    margin: 0;
+    font-size: var(--font-h2);
+      font-weight:800;
+      color: var(--hitam);
+   }
+
 .section-header a {
    text-decoration: none;
    color: var(--primary);
@@ -299,7 +306,7 @@ Rapihkan kode CSS berikut:
        margin: 0px;
        border-radius: 0;
        display: block;
-       background-color: #111111;
+       background-color: var(--hitam);
        background-size: cover;
        background-position: center;
        background-repeat: no-repeat;
@@ -1067,9 +1074,10 @@ Rapihkan kode CSS berikut:
 }
 @media (min-width: 1024px) {
   .top-layout {
-    grid-template-columns: 3fr 1fr; /* hero kiri, kategori kanan */
+    grid-template-columns: 4fr 2fr; /* hero kiri, kategori kanan */
     align-items: stretch;
-    gap: 24px;
+    gap: 0px;
+     background:var(--hitam);
   }
 
   .top-layout .featured-hero {
@@ -1156,6 +1164,13 @@ Rapihkan kode CSS berikut:
       font-weight:800;
    }
    
+   .section-headerz h2 {
+   margin: 0;
+    font-size: var(--font-h1);
+      font-weight:800;
+      color: var(--hitam);
+   }
+   
    .latest-title {
     margin: 0;
     font-size: var(--font-h2);
@@ -1169,7 +1184,13 @@ Rapihkan kode CSS berikut:
   width: 48px;
   height: 48px;
    }
-   
+
+      .section-headerz h2 {
+    margin: 0;
+    font-size: var(--font-h1);
+      font-weight:800;
+      color: var(--hitam);
+   }
 }
 
 @media (min-width: 1024px) { 
@@ -1202,6 +1223,13 @@ Rapihkan kode CSS berikut:
       font-weight:800;
    }
 
+   .section-headerz h2 {
+    margin: 0;
+    font-size: var(--font-h1);
+      font-weight:800;
+      color: var(--white);
+   }
+   
    .latest-title {
     margin: 0;
     font-size: var(--font-h2);
@@ -1262,6 +1290,14 @@ Rapihkan kode CSS berikut:
     font-size: var(--font-h1);
       font-weight:800;
 }
+
+      .section-headerz h2 {
+    margin: 0;
+    font-size: var(--font-h1);
+      font-weight:800;
+      color: var(--white);
+   }
+   
    .latest-title {
     margin: 0;
     font-size: var(--font-h2);
