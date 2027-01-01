@@ -1058,7 +1058,13 @@ Rapihkan kode CSS berikut:
   margin: 0;
    padding: 24px;
 }
+@media (min-width: 481px) {
 
+.lego-card .content-title {
+    font-size: var(--font-h2);
+    line-height: 1.25;
+}
+}
 @media (min-width: 1024px) {
   .top-layout {
     grid-template-columns: 3fr 1fr; /* hero kiri, kategori kanan */
