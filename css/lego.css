@@ -60,11 +60,12 @@
 .lego-card .content-description {
     //*order: -1;*/
     margin: 0;
-    font-size: var(--font-size);
+    font-size: var(--font-small);
     font-weight: 400;
     /*letter-spacing: .12em;*/
     text-transform: none;
     color: #333333;
+    padding:12px 0;
 }
 
 .lego-card .content-title {
