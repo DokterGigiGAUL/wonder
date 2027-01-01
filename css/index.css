@@ -1345,13 +1345,13 @@
   display: inline-flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
-  padding: 8px 8px 8px 24px; /* Padding kiri lebih besar karena ada teks */
+  gap: 18px;
+  padding: 6px 6px 6px 24px; /* Padding kiri lebih besar karena ada teks */
   border: none;
   border-radius: 50px; /* Membuat bentuk kapsul */
   
   /* Warna */
-  background-color: var(--accent); /* Warna teal sesuai gambar */
+  background-color: var(--primary); /* Warna teal sesuai gambar */
   color: #ffffff;
   
   /* Tipografi */
