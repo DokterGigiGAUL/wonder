@@ -42,10 +42,11 @@ Rapihkan kode CSS berikut:
    --font-title: 17px;
    --font-h2: 22px;
    --font-header:24px;
+   --font-h1: 28px;
 }
 
    body {
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-family: Inter,-apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
        -webkit-font-smoothing: antialiased;
        -moz-osx-font-smoothing: grayscale;
       background: var(--bg);
@@ -227,7 +228,7 @@ Rapihkan kode CSS berikut:
 .header {
     background: var(--primary); 
     color: var(--card);
-    padding: 12px 24px;
+    padding: 6px 24px;
     gap: var(--home-card-gap);
     display: flex;
     justify-content: space-between;
@@ -236,11 +237,12 @@ Rapihkan kode CSS berikut:
 }
 
 .header h1 {
-    font-size: var(--font-header);
+    font-size: var(--font-h1);
     margin: 0;
     flex: 1;
     text-align: left;
    padding-bottom:6px;
+   font-weight: 800;
 }
 
 .app-brand {
@@ -968,15 +970,15 @@ Rapihkan kode CSS berikut:
 .latest-list {
     display: flex;
     flex-direction: column;
-    gap: 16px;
-    margin: 0 16px;
-    padding-bottom: 16px;
+    gap: 18px;
+    margin: 0 24px;
+    padding-bottom: 24px;
 }
 
 .latest-card {
     display: flex;
     align-items: start;
-    gap: 16px;
+    gap: 18px;
     padding: 0px;
     background: var(--card);
     border-radius: 16px;
