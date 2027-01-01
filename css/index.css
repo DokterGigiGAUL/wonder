@@ -1320,3 +1320,58 @@
   height: 48px;
    }
 }
+
+.button {
+  /* Layout & Bentuk */
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 8px 8px 8px 24px; /* Padding kiri lebih besar karena ada teks */
+  border: none;
+  border-radius: 50px; /* Membuat bentuk kapsul */
+  
+  /* Warna */
+  background-color: var(--accent); /* Warna teal sesuai gambar */
+  color: #ffffff;
+  
+  /* Tipografi */
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  text-decoration: none;
+  
+  /* Interaksi & Bayangan */
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(53, 122, 130, 0.2);
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+/* Efek saat kursor diarahkan (hover) */
+.button:hover {
+  background-color: #0066cc;
+}
+
+/* Efek saat ditekan (active) */
+.button:active {
+  transform: scale(0.98);
+}
+
+/* Lingkaran putih untuk ikon panah */
+.button .arrow-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  background-color: #ffffff;
+  color: var(--accent); /* Warna panah sama dengan warna tombol */
+  border-radius: 50%;
+  transition: transform 0.2s ease;
+}
+
+/* Animasi panah sedikit bergeser saat tombol di-hover */
+.button:hover .arrow-icon {
+  transform: translateX(2px);
+}
