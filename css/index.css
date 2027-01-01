@@ -62,170 +62,6 @@ Rapihkan kode CSS berikut:
        padding: 0;
    }
 
-/* Responsiveness on Variables */
-@media (min-width: 481px)  { 
-   :root { 
-      --thumb-size:160px;
-      --home-card-per-view: 3.25; 
-         --font-small:15px;
-      --font-badge: 13px;
-      --font-size: 18px; 
-      --font-title: 20px;
-      --font-h2: 25px;
-      --font-header:28px;
-   }
-   
-   .featured-overlay {
-   gap:18px;
-      padding: 24px;
-   }
-
-   .latest-info {
-   padding: 24px 16px;
-   }
-
-   .section-header h2 {
-    margin: 0;
-    font-size: var(--font-header);
-      font-weight:800;
-   }
-   
-   .latest-title {
-    margin: 0;
-    font-size: var(--font-h2);
-   }
-
-   .hero-featured-description {
-    font-size: var(--font-title);
-   }
-
-   .latest-arrow {
-  width: 48px;
-  height: 48px;
-   }
-   
-}
-
-@media (min-width: 1024px) { 
-   :root { 
-      --thumb-size:160px;
-      --home-card-per-view: 4.25; 
-         --font-small:17px;
-      --font-badge: 15px;
-      --font-size: 21px; 
-      --font-title: 23px;
-      --font-h2: 30px;
-      --font-header:36px;
-   }
-
-   .category-icon{
-   display:none!important;
-   }
-
-   .category-iconz {
-      width:42px;
-      height:42px;
-       flex-shrink: 0;
-       display: flex!important;
-       justify-content: center;
-       align-items: center;
-       border-radius: 6px;
-   }
-   
-      .latest-info {
-   padding: 24px 16px;
-   }
-
-   .section-header h2 {
-    margin: 0;
-    font-size: var(--font-header);
-      font-weight:800;
-   }
-
-   .latest-title {
-    margin: 0;
-    font-size: var(--font-h2);
-   }
-
-   .hero-featured-description {
-    font-size: var(--font-title);
-   }
-
-   .feature-btn{
-      margin-top:24px;
-   }
-
-   .lego-card {
-    position: relative;
-   }
-   
-   .latest-arrow {
-  width: 64px!important;
-  height: 64px!important;
-   }
-
-   .category-card img {
-   width:36px;
-   }
-
-   .category-card {
-   width:64px;
-   height:64px;
-   }
-
-   .latest-list {
-   display: flex;
-    flex-direction: row;
-    overflow-x: auto;
-    overflow-y: hidden;
-    scroll-snap-type: x proximity;
-    -webkit-overflow-scrolling: touch;
-    scrollbar-width: none;
-   }
-}
-
-@media (min-width: 1440px) { 
-   :root { 
-      --thumb-size:160px;
-      --home-card-per-view: 3.25; 
-         --font-small:19px;
-      --font-badge: 17px;
-      --font-size: 20px; 
-      --font-title: 26px;
-      --font-h2: 30px;
-      --font-header:42px;
-   }
-      .container {
-         max-width:1024px;
-         margin: 0 auto;
-      }
-      .latest-info {
-   padding: 24px 18px;
-   }
-
-   .section-header h2 {
-    margin: 24px 0 18px;
-    font-size: var(--font-header);
-      font-weight:800;
-}
-   .latest-title {
-    margin: 0;
-    font-size: var(--font-h2);
-   }
-
-   .hero-featured-description {
-    font-size: var(--font-title);
-   }
-   
-   .feature-btn{
-      margin-top:24px;
-   }
-
-   .latest-arrow {
-  width: 48px;
-  height: 48px;
-   }
-}
 
 /* ==========================================
 2. HEADER & NAVIGATION
@@ -581,14 +417,16 @@ Rapihkan kode CSS berikut:
    .category-card {
        display: flex;
        align-items: center;
-       gap: 16px;
-       padding: 12px 16px;
+       gap: 18px;
+       padding: 12px 18px;
        background: var(--card);
        border: none;
-       border-radius: 8px;
+       border-radius: 12px;
       box-shadow: var(--shadow);
        cursor: pointer;
        transition: .2s;
+      justify-content: center;
+
    }
    
    .category-card:hover {
@@ -853,8 +691,8 @@ Rapihkan kode CSS berikut:
    .category-grid {
        display: grid;
        /* Mengubah layout menjadi 2 kolom x 2 baris sejajar */
-       grid-template-columns: repeat(2, 1fr); 
-       gap: 16px; /* Jarak disesuaikan agar muat di layar HP */
+       grid-template-columns: repeat(4, 1fr); 
+       gap: 18px; /* Jarak disesuaikan agar muat di layar HP */
    }
 
    .category-card {
@@ -909,15 +747,21 @@ Rapihkan kode CSS berikut:
 
    .featured-badge {
        
-       font-size: var(--font-size);}
+       font-size: var(--font-small);}
 
    .hero-featured-title {
        margin: 0;
-       font-size: 42px;
-       line-height: 1.3;
+       font-size: 48px;
+       line-height: 1.25;
+   }
+   .content-title{
+      font-size:var(--font-h3);
+}
+   .lego-card .content-btn{
+         font-size:var(--font-h4);
+
    }
 }
-
 /* Desktop Breakpoint (min-width: 1024px) */
 @media (min-width: 1024px) {
 
@@ -1281,4 +1125,152 @@ Rapihkan kode CSS berikut:
     border: none;
     font-weight: 700;
    margin-bottom: 16px;
+}
+
+
+/* Responsiveness on Variables */
+@media (min-width: 481px)  { 
+   :root { 
+      --thumb-size:160px;
+      --home-card-per-view: 3.25; 
+   }
+   
+   .featured-overlay {
+   gap:18px;
+      padding: 24px;
+   }
+
+   .latest-info {
+   padding: 24px 16px;
+   }
+
+   .section-header h2 {
+    margin: 0;
+    font-size: var(--font-h1);
+      font-weight:800;
+   }
+   
+   .latest-title {
+    margin: 0;
+    font-size: var(--font-h2);
+   }
+
+   .hero-featured-description {
+    font-size: var(--font-title);
+   }
+
+   .latest-arrow {
+  width: 48px;
+  height: 48px;
+   }
+   
+}
+
+@media (min-width: 1024px) { 
+   :root { 
+      --thumb-size:160px;
+      --home-card-per-view: 4.25; 
+   }
+
+   .category-icon{
+   display:none!important;
+   }
+
+   .category-iconz {
+      width:42px;
+      height:42px;
+       flex-shrink: 0;
+       display: flex!important;
+       justify-content: center;
+       align-items: center;
+       border-radius: 6px;
+   }
+   
+      .latest-info {
+   padding: 24px 16px;
+   }
+
+   .section-header h2 {
+    margin: 0;
+    font-size: var(--font-h1);
+      font-weight:800;
+   }
+
+   .latest-title {
+    margin: 0;
+    font-size: var(--font-h2);
+   }
+
+   .hero-featured-description {
+    font-size: var(--font-title);
+   }
+
+   .feature-btn{
+      margin-top:24px;
+   }
+
+   .lego-card {
+    position: relative;
+   }
+   
+   .latest-arrow {
+  width: 64px!important;
+  height: 64px!important;
+   }
+
+   .category-card img {
+   width:36px;
+   }
+
+   .category-card {
+   width:64px;
+   height:64px;
+   }
+
+   .latest-list {
+   display: flex;
+    flex-direction: row;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x proximity;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+   }
+}
+
+@media (min-width: 1440px) { 
+   :root { 
+      --thumb-size:160px;
+      --home-card-per-view: 3.25; 
+   }
+      .container {
+         max-width:1024px;
+         margin: 0 auto;
+      }
+      .latest-info {
+   padding: 24px 18px;
+   }
+
+   .section-header h2 {
+    margin: 24px 0 18px;
+    font-size: var(--font-h1);
+      font-weight:800;
+}
+   .latest-title {
+    margin: 0;
+    font-size: var(--font-h2);
+   }
+
+   .hero-featured-description {
+    font-size: var(--font-title);
+   }
+   
+   .feature-btn{
+      margin-top:24px;
+   }
+
+   .latest-arrow {
+  width: 48px;
+  height: 48px;
+   }
 }
