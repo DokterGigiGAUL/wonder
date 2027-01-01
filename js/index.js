@@ -161,10 +161,10 @@ function createContentCard({
 
     const isEbook = item?.type === "ebook" || extraClass.includes("ebook-card");
 
-    const badge = clone.querySelector(".featured-badge");
+    const badge = clone.querySelector(".featured-badgez");
     if (badge) {
         if (isEbook || item?.premium) {
-            badge.textContent = "👑 Premium";
+            badge.textContent = "👑";
         } else {
             badge.remove();
         }
