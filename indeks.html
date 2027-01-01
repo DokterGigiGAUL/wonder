@@ -8,9 +8,76 @@
 	<link rel="icon" type="image/png" href="assets/images/favicon.ico" sizes="any">
 	<link rel="stylesheet" href="css/index.css" /> 
 	<link rel="stylesheet" href="css/lego.css" /> 
+	<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://doktergigigaul.github.io/wonder/#organization",
+      "name": "Gigital App",
+      "alternateName": "Wonder App Kedokteran Gigi",
+      "url": "https://doktergigigaul.github.io/wonder/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://doktergigigaul.github.io/wonder/assets/images/logo-gigital-app-typo.png"
+      },
+      "sameAs": [
+        "https://gigital.myr.id/ebook",
+        "https://www.youtube.com/@doktergigigaul",
+        "https://dentabrix.carrd.co"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://doktergigigaul.github.io/wonder/#website",
+      "url": "https://doktergigigaul.github.io/wonder/",
+      "name": "Wonder App Kedokteran Gigi",
+      "alternateName": "Gigital App",
+      "inLanguage": "id",
+      "publisher": {
+        "@id": "https://doktergigigaul.github.io/wonder/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://doktergigigaul.github.io/wonder/explore.html?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://doktergigigaul.github.io/wonder/#webapp",
+      "name": "Wonder App Kedokteran Gigi",
+      "url": "https://doktergigigaul.github.io/wonder/",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Any",
+      "inLanguage": "id",
+      "about": {
+        "@type": "MedicalSpecialty",
+        "name": "Dentistry"
+      },
+      "isPartOf": {
+        "@id": "https://doktergigigaul.github.io/wonder/#website"
+      },
+      "provider": {
+        "@id": "https://doktergigigaul.github.io/wonder/#organization"
+      },
+      "offers": {
+        "@type": "AggregateOffer",
+        "priceCurrency": "IDR",
+        "availability": "https://schema.org/OnlineOnly",
+        "url": "https://gigital.myr.id/ebook"
+      }
+    }
+  ]
+}
+</script>
   <style>
     *.home-section{
-    margin-top:16px;
+    margin-top:0px;
     }
     :root {
     --home-card-per-view: 2.25;
@@ -40,7 +107,7 @@
         </div>
 	</header> 
 	<!-- Search Bar -->
-	<div class="search-bar-wrap">
+	<div class="search-bar-wrap2">
 		<form id="siteSearchForm" class="search-bar" role="search">
 			<input type="search" id="siteSearchInput" name="q" class="search-input" placeholder="Cari kuis, TTS, kasus, komik..." aria-label="Cari konten">
 			<button type="submit" class="search-btn">Cari</button>
