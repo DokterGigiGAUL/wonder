@@ -13,7 +13,7 @@
     --primary: #0076DF;
     --primary-dark: #123456;
     --hitam: #1e1e1e;
-    --bg: #f4f7fb;
+    --bg: #f0f0f0;
     --card: #ffffff;
     --text: #1f2937;
     --text-muted: #6b7280;
@@ -103,7 +103,9 @@
 .search-bar-wrap {
     margin-bottom: 24px;
 }
-
+.search-bar-wrap2 {
+    margin: 18px 24px;
+}
 .search-bar {
     display: flex;
     gap: 8px;
@@ -211,9 +213,8 @@
     scroll-snap-align: start;
     /*
    border-radius: var(--border-radius);
-   background: var(--card);
+   background: var(--card);*/
    box-shadow: var(--shadow);
-   */
     overflow: hidden;
     text-decoration: none;
     color: inherit;
@@ -224,16 +225,18 @@
        width: 100%;
        object-fit: cover;
        display: block;
-          border-radius: var(--border-radius);
+          border-radius: 0 0 var(--border-radius) var(--border-radius);
           aspect-ratio: 10 / 9;
    }
 
    .content-info {
        display: flex;
        flex-direction: column;
-       gap: 4px;
+       gap: 0px;
        flex: 1;
-         padding: 12px 4px 0px;    
+         padding: 12px;    
+      background:var(--card);
+      border-radius: 0 0 var(--border-radius) var(--border-radius);
    }
    
    .content-title, 
