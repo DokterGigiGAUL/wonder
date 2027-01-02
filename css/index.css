@@ -1141,6 +1141,7 @@
     align-items: center;
     text-align: center;
     padding-top: 20px;
+   background: transparent;
 }
 
 .lego-card .content-description {
@@ -1328,7 +1329,9 @@
 @media (min-width: 1024px) { 
    :root { 
       --thumb-size:160px;
-      --home-card-per-view: 4.25; 
+      --home-card-per-view: 3.25;
+      --max-width:728px;
+      --margin: 0 auto;
    }
 
    .category-icon{
