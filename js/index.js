@@ -337,6 +337,7 @@ function loadEbooks() {
 }
 
 function loadLego() {
+    console.log("loadLego:", { legoContainer, hasLegoSets: typeof legoSets !== "undefined" });
     if (!legoContainer || typeof legoSets === "undefined") return;
     legoContainer.innerHTML = "";
 
