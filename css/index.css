@@ -299,6 +299,106 @@
 /* ==========================================
 5. FEATURED HERO & FEATURED LATEST
    ========================================== */
+.featured-hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+  height: auto;
+  aspect-ratio: auto;
+  padding: 16px;
+  border-radius: 20px;
+  background-color: #1f2937;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+  box-shadow: 0px 25px 15px -15px rgba(0, 0, 0, 0.2);
+}
+
+.featured-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.35) 0%,
+    rgba(0, 0, 0, 0.55) 50%,
+    rgba(0, 0, 0, 0.85) 100%
+  );
+}
+
+.featured-hero .search-bar-wrap,
+.featured-hero .featured-overlay {
+  position: relative;
+  inset: auto;
+  z-index: 2;
+  padding: 0;
+}
+
+.featured-overlay {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: #fff;
+}
+
+.featured-badge {
+  display: inline-flex;
+  align-items: center;
+  width: max-content;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(6px);
+}
+
+.hero-featured-title {
+  margin: 0;
+  font-size: clamp(22px, 4vw, 36px);
+  line-height: 1.25;
+}
+
+.hero-featured-description {
+  margin: 0;
+  font-size: clamp(14px, 2vw, 18px);
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.hero-featured-actions .button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: 1.5px solid #f0f0f0;
+  background: transparent;
+  color: #f0f0f0;
+  text-decoration: none;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.hero-featured-actions .button:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+@media (min-width: 481px) {
+  .featured-hero {
+    padding: 24px;
+    gap: 32px;
+  }
+}
+/* ==========================================
+5. FEATURED HERO & FEATURED LATEST
+
 
    .featured-hero {
        position: relative;
@@ -318,12 +418,12 @@
        content: "";
        position: absolute;
        inset: 0;
-       /*background: linear-gradient(
+       background: linear-gradient(
            to top,
            rgba(0,0,0,.82) 10%,
            rgba(0,0,0,.45) 55%,
            rgba(0,0,0,.15) 100%
-       );*/
+       );
        border-radius: 0px;
    }
 
@@ -357,8 +457,8 @@
           letter-spacing: 0.25rem;
        font-weight: 400;
        color: #fff;
-       /*background: rgba(0, 0, 0, .25);
-       backdrop-filter: blur(6px);*/
+       background: rgba(0, 0, 0, .25);
+       backdrop-filter: blur(6px);
        width: max-content;
       margin-bottom: 6px;
    }
@@ -419,10 +519,10 @@
        font-weight: 400;
        color: #fff;
        background: #0076DF;
-       /*backdrop-filter: blur(6px);*/
+       backdrop-filter: blur(6px);
        width: max-content;
    }
-
+   ========================================== */
 /* ==========================================
 6. CATEGORIES & OTHER COMPONENTS
    ========================================== */
@@ -667,7 +767,7 @@
 
 /* Tablet Breakpoint (min-width: 481px) */
 @media (min-width: 481px) {
-
+/*
     .featured-hero {
         aspect-ratio: 2 / 1;
         margin-bottom: 24px;
@@ -684,7 +784,7 @@
     .featured-latest {
         top: calc((100vw / 2) - 90px);
     }
-
+*/
     .content-card.premium::before,
     .list-card.premium::before,
     .featured-card.premium::before {
@@ -797,13 +897,13 @@
 }
 /* Desktop Breakpoint (min-width: 1024px) */
 @media (min-width: 1024px) {
-
+/*  
     .featured-hero {
         aspect-ratio: 3 / 1;
         margin-bottom: 24px;
     }
 
-/*    .featured-latest {
+  .featured-latest {
         top: calc((100vw / 2) - 220px);
     }*/
 
