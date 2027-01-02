@@ -1502,7 +1502,7 @@
   width: 28px;
   height: 28px;
   background-color: #ffffff;
-  color: var(--accent); /* Warna panah sama dengan warna tombol */
+  color: var(--primary); /* Warna panah sama dengan warna tombol */
   border-radius: 50%;
   transition: transform 0.2s ease;
 }
