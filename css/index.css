@@ -101,7 +101,7 @@
    2b. SEARCH BAR (GLOBAL — index & explore)
    ========================================== */
 .search-bar-wrap {
-    margin-bottom: 24px;
+    margin-bottom: 0px;
 }
 .search-bar-wrap2 {
     margin: 18px 24px;
@@ -376,7 +376,7 @@
   align-items: center;
   gap: 8px;
   margin-top: 12px;
-  padding: 12px 24px 24px;
+  padding: 6px 6px 6px 18px;
   border-radius: 50px;
   border: 1.5px solid var(--primary);
   background: var(--primary);
