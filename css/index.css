@@ -543,7 +543,7 @@
        margin-bottom: 18px;
       padding:0 24px;
    }
-   
+   /*
    .category-grid {
        display: grid;
        grid-template-columns: repeat(2, 1fr);
@@ -555,6 +555,26 @@
        align-items: center;
        gap: 18px;
        padding: 12px 18px;
+       background: var(--card);
+       border: none;
+       border-radius: 12px;
+      box-shadow: var(--shadow);
+       cursor: pointer;
+       transition: .2s;
+      justify-content: center;
+
+   }*/
+.category-grid {
+       display: grid;
+       grid-template-columns: repeat(4, 1fr);
+       gap: 12px;
+   }
+   
+   .category-card {
+       display: flex;
+       align-items: center;
+       gap: 12px;
+       padding: 12px;
        background: var(--card);
        border: none;
        border-radius: 12px;
