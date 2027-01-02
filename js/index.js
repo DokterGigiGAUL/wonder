@@ -161,7 +161,7 @@ function createContentCard({
 
     const isEbook = item?.type === "ebook" || extraClass.includes("ebook-card");
 
-    const badge = clone.querySelector(".featured-badgez");
+    const badge = clone.querySelector(".featured-badge");
     if (badge) {
         if (isEbook || item?.premium) {
             badge.textContent = "👑";
