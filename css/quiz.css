@@ -2,34 +2,41 @@
    KUIS
 ========================== */
 :root {
-    /* Colors #2563eb */
+    /* Colors */
 
-    --primary: #123456;
-    --primary-dark: #1d4ed8;
+    --primary: #0076DF;
+    --primary-dark: #123456;
     --hitam: #1e1e1e;
-    --bg: #f4f7fb;
+    --bg: #f0f0f0;
     --card: #ffffff;
     --text: #1f2937;
     --text-muted: #6b7280;
     --text-light: #999999;
     --border: #e5e7eb;
     --success: #008000;
-    --danger: #e53935;
+    --danger: #990000;
     
     /* Layout & Spacing */
-    --shadow: 0 10px 20px rgba(0, 0, 0, .1);
-    --shadow-card: 0 6px 18px rgba(0, 0, 0, .15);
-    --radius: 12px;
-    --card-radius: 18px;
-    --button-radius: 14px;
-   --border-radius: 10px;
-    --home-card-gap: 16px;
-    --home-card-per-view: 2.25;
-      --font-list: 13px;
+   
+   --shadow: 0px 25px 15px -15px rgba(0, 0, 0, 0.2);
+   --shadow-card: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+   --radius: 12px;
+   --card-radius: 18px;
+   --button-radius: 14px;
+   --border-radius: 20px;
+   --thumb-size:112px;
+   
+   --home-card-gap: 16px;
+   --home-card-per-view: 2.25;
+   
+   --font-badge: 11px;
+   --font-small:13px;
    --font-size: 15px;
    --font-title: 17px;
-   --font-h2: 20px;
-   --font-header:24px;
+   --font-h4: 19px;
+   --font-h3: 21px;
+   --font-h2:24px;
+   --font-h1: 32px;
 }
 
 /* Responsiveness on Variables */
@@ -99,7 +106,7 @@
 }
 
 .quiz-title, .tts-title, .case-title{
-    font-size:var(--font-h2);
+    font-size:var(--font-h3);
     line-height:1.15;
     margin-bottom:6px;
 }
